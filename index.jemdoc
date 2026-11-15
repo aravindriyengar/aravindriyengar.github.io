@@ -3,6 +3,9 @@
 
 == Publications
 
+==== Trust and Reputation for AI Agents
+- [https://arxiv.org/abs/2603.08575 Trust via Reputation of Conviction]\n A. R. Iyengar\n /arXiv preprint/ arXiv:2603.08575 \[cs.AI\], Mar. 2026 ([files/reputation_trust.pdf PDF])
+
 ==== Synchronization Error Channels
 - [files/isw_13_tit_sec.pdf On the Capacity of Channels with Timing Synchronization Errors]\n A. R. Iyengar, P. H. Siegel and J. K. Wolf\n /IEEE Transactions on Information Theory/, Vol. 62, No. 2, pp. 793-810, Feb. 2016.
 -- Shorter version presented at ISIT 2011\n [http://arxiv.org/pdf/1106.0070v1 Modeling and Information Rates for Synchronization Error Channels]\n /Proceedings of the IEEE International Symposium on Information Theory/, pp. 380-384\n 31 Jul.-5 Aug. 2011, St. Petersburg, Russia
